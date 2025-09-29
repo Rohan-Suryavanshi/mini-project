@@ -1,46 +1,3 @@
-# #Guess the number
-# from random import randint
-
-# easy_level_turns = 10
-# hard_level_turns =5
-# #function to check user guess against actual answer
-# def check_answer(guess,answer):
-#     if guess > answer:
-#         print("Too High.")
-#     elif guess < answer:
-#         print("Too Low.")
-#     else:
-#         print(f"You got it! The answer was {answer}.")
-# #make function to set difficluty.
-
-# def set_difficluty():
-#     level = input("choose a difficulty.Type 'easy' or 'hard': ")
-#     if level == 'easy':
-#         return  easy_level_turns 
-#     else:
-#        return hard_level_turns
-    
-# def game():
-#     #choosing a random number between 1 and 100
-#     print("wlcome to the number guessing game")
-#     print("I'm thinking of the number between 1 and 100.")
-#     answer = randint(1,100)
-#     print(f"print the correct answer is{answer}")
-
-#     #choose difficulty
-#     turns = set_difficluty()
-#     print(f"You have {turns} attempts remeaning to guess the number")
-
-#     #Repeating the guessing function after the answer is wrong
-#     guess = 0
-#     while guess != answer:
-
-#         #make the user guess the number
-#         guess = int(input("make a guess"))
-
-#         check_answer(guess,answer)
-# game()
-
 from random import randint
 from art import logo
 
@@ -94,4 +51,5 @@ def game():
 
 
 game()
+
 
